@@ -15,7 +15,7 @@
     %>
     <h3>
         <% if ("j97".equals(album)) { %>
-            J97 - Nhon Ly Oi
+            Album: J97 - Nhon Ly Oi
         <% } else if ("buitl".equals(album)) { %>
             buitruonglinh - Tung Ngay Nhu Mai Mai
         <% } else if ("bray".equals(album)) { %>
@@ -35,7 +35,7 @@
         if ("j97".equals(album)) {
     %>
         <tr>
-            <td>Thien Ly Oi</td>
+            <td>Thien ly oi</td>
             <td><audio controls><source src="files/j97nhonlyoi.mp3" type="audio/mpeg"></audio></td>
             <td><a href="files/j97nhonlyoi.mp3" download>Download</a></td>
         </tr>
